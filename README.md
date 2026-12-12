@@ -6,7 +6,6 @@ I like building things end to end and finding out how they break: right now that
 ### What I'm working on
 - 🧠 **AI:** a multimodal disease-diagnosis system built on LLaVA-1.5-7B with QLoRA fine-tuning and RAG (team project, VGU).
 - 🔐 **Web security:** CyberJutsu Web Penetration Testing 1, practising common web vulnerabilities with Burp Suite.
-- 🇩🇪 **German:** A2 course completed, getting back into it.
 
 ### Featured projects
 | Project | What it is | Stack |
