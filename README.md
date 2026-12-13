@@ -11,11 +11,12 @@ I like building things end to end and finding out how they break: right now that
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [llava-qlora-diagnosis](https://github.com/1N2H/llava-qlora-diagnosis) | Diagnoses 9 infectious diseases from clinical case text and images. Full pipeline: label verification, leakage control, QLoRA fine-tuning, RAG and evaluation. Accuracy under 11% → about 74% on 39 validation cases. | PyTorch, Transformers, PEFT, bitsandbytes |
-| [co-ta](https://github.com/1N2H/co-ta) | Online multiplayer Cờ Ta board game: rules engine with AI, online matches, Glicko-2 rating, CI/CD with Firebase emulator tests | TypeScript, React, Firebase, GitHub Actions |
-| [TinyProject](https://github.com/1N2H/TinyProject) | Linear algebra library written from scratch (Gaussian elimination, conjugate gradient) and a linear regression model that predicts CPU performance | C++ |
+| [co-ta](https://github.com/1N2H/co-ta) | Online multiplayer Cờ Ta board game: rules engine with an alpha-beta search AI, online matches, Glicko-2 rating, CI/CD with Firebase emulator tests | TypeScript, React, Firebase, GitHub Actions |
+| [distributed-dispute-resolver-llm](https://github.com/1N2H/distributed-dispute-resolver-llm) | Team project: AI-arbitrated e-commerce dispute resolver. FastAPI gateway fans out cases over RabbitMQ to Elasticsearch workers; Gemini gives a verdict citing the policy clause. I built the worker layer and its error handling. | Python, FastAPI, RabbitMQ, Elasticsearch, Docker |
 
 ### Tech
 - **AI/ML:** PyTorch · Hugging Face Transformers · PEFT/QLoRA · bitsandbytes · RAG
+- **Backend:** FastAPI · RabbitMQ · Elasticsearch · Firebase
 - **Security:** Burp Suite · web penetration testing fundamentals
 - **Languages:** Python · C++ · Java · TypeScript
 - **Tools:** Git · GitHub Actions · Docker · Firebase · AWS · Google Colab
